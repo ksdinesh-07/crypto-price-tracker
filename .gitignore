@@ -1,0 +1,39 @@
+
+# Virtual environments
+crypto_env/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Selenium and browser drivers
+geckodriver.log
+webdriver/
+
+# Data files
+*.csv
+*.json
+*.xlsx
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Matplotlib
+*.png
+*.jpg
